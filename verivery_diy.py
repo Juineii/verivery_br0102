@@ -11,7 +11,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 # ================== Git 推送配置 ==================
-GITHUB_REPO = "Juineii/evnne_br0902"
+GITHUB_REPO = "Juineii/verivery_br0102"
 GITHUB_BRANCH = "main"
 PUSH_INTERVAL = 60
 # GitHub Personal Access Token 优先从环境变量 GITHUB_TOKEN 读取
@@ -20,15 +20,15 @@ PUSH_INTERVAL = 60
 # key   : API 返回的 opt_id（"000A" ~ "000G"），可以从抓包里的 "opt_id" 字段确认
 # value : 该选项对应的 CSV 文件完整路径（Windows 示例；Linux/macOS 请改成 /home/xxx/...）
 OPTION_FILE_MAP = {
-    "000A": r"D:\fansign\local-ing\verivery_br0102\DONGHEON_DIY.csv",
-    "000B": r"D:\fansign\local-ing\verivery_br0102\GYEHYEON_DIY.csv",
-    "000C": r"D:\fansign\local-ing\verivery_br0102\YEONHO_DIY.csv",
-    "000D": r"D:\fansign\local-ing\verivery_br0102\YONGSEUNG_DIY.csv",
-    "000E": r"D:\fansign\local-ing\verivery_br0102\KANGMIN_DIY.csv"
+    "000A": r"D:\fansign\ing\verivery_br0102\DONGHEON_DIY.csv",
+    "000B": r"D:\fansign\ing\verivery_br0102\GYEHYEON_DIY.csv",
+    "000C": r"D:\fansign\ing\verivery_br0102\YEONHO_DIY.csv",
+    "000D": r"D:\fansign\ing\verivery_br0102\YONGSEUNG_DIY.csv",
+    "000E": r"D:\fansign\ing\verivery_br0102\KANGMIN_DIY.csv"
 }
 
 # 没匹配到 opt_id 时，统一写到这个文件（可自定义）
-DEFAULT_LOG_FILE = r"D:\fansign\local-ing\verivery_br0102\其他.csv"
+DEFAULT_LOG_FILE = r"D:\fansign\ing\verivery_br0102\其他.csv"
 
 # 确保所有目录都存在
 for _f in list(OPTION_FILE_MAP.values()) + [DEFAULT_LOG_FILE]:
