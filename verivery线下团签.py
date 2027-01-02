@@ -51,7 +51,7 @@ headers = {
 cookies = {
     "_fwb": "33C7kmCKPmroNREFFdzESJ.1760455807491",
     "analytics_longterm": "analytics_longterm.beatroad_2.E6A62AE.1760455810919",
-    "CVID_Y": "CVID_Y.535755404a5a515d6c02.1798888148161",
+    "CVID_Y": "CVID_Y.535755404a5a515d6c02.1798895993755",
     "siteLT": "dd4aeff5-5c7e-67f0-4cf9-f3c9e1d79337",
     "CFAE_CUK1Y": "CFAE_CUK1Y.beatroad_1.QK5QE2N.1761025757505",
     "wcs_bt": "undefined:1785295412|undefined:1785295392|unknown:1778812704",
@@ -67,12 +67,17 @@ cookies = {
     "fb_external_id": "ccd90dbcd056173b970c5d4c3a2c04579110630c0a0f3462b984a6cab980bdb3",
     "atl_epcheck": "1",
     "atl_option": "1%2C1%2CH",
+    "fb_event_id": "event_id.beatroad.2.GGSGOXSQH4DUNJ9P600KOD1ZSF7FJQNR",
+    "analytics_session_id": "analytics_session_id.beatroad_2.2A9B3AD.1798895929270",
+    "siteSID": "531876ba-b405-4689-5732-0a35500a24ad",
+    "CVID": "CVID.535755404a5a515d6c02.1798895929270",
     "iscache": "F",
     "ec_mem_level": "2",
-    "analytics_session_id": "analytics_session_id.beatroad_2.ECE4E9C.1798886551039",
-    "siteSID": "cb35f1ea-9329-8125-69ec-7a6abc90f7ce",
-    "CVID": "CVID.535755404a5a515d6c02.1798886551039",
     "isviewtype": "pc",
+    "basketcount_2": "2",
+    "basketprice_2": "%26%2336%3B34.56",
+    "ec_async_cache_basket_version": "1798895992501_mdlcav15zvs50",
+    "wishcount_2": "0",
     "couponcount_2": "0",
     "ec_async_cache_avail_mileage_2": "0.00",
     "ec_async_cache_used_mileage_2": "0.00",
@@ -81,12 +86,7 @@ cookies = {
     "ec_async_cache_used_deposit_2": "0",
     "ec_async_cache_all_deposit_2": "0",
     "ec_async_cache_deposit_refund_wait_2": "0",
-    "ec_async_cache_member_total_deposit_2": "0",
-    "basketcount_2": "1",
-    "basketprice_2": "%26%2336%3B17.28",
-    "ec_async_cache_basket_version": "1798888147229_ebl0q7qawmv7",
-    "fb_event_id": "event_id.beatroad.2.92MXAFRP2N9YGXM1S09ZOLMVROYLIEXG",
-    "wishcount_2": "0"
+    "ec_async_cache_member_total_deposit_2": "0"
 }
 
 # ========== requests 会话配置 ==========
